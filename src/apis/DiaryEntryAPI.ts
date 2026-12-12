@@ -5,7 +5,7 @@ import {
 import {APIResponse, APIStatus} from "#root/src/types.ts";
 import {BaseDiaryEntry} from "#root/src/routes/portfolio-diary/portfolio-page/PortfolioPage.tsx";
 
-const baseUrl = `${import.meta.env.VITE_API_BASE_URL}/diary-entry`;
+const baseUrl = `/api/v1/diary-entry`;
 
 const diaryEntryMapperBE = (sourceObj: Partial<DiaryEntry>): Partial<DiaryEntryBE> => {
 

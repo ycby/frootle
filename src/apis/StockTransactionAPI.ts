@@ -2,7 +2,7 @@ import {NewTransactionInputs, TransactionData, TransactionDataBE} from "#root/sr
 import {APIResponse, APIStatus, TransactionType} from "#root/src/types.ts";
 import Money from "money-type";
 
-const baseUrl = `${import.meta.env.VITE_API_BASE_URL}/transaction`;
+const baseUrl = `/api/v1/transaction`;
 
 const transactionMapperBE = (sourceObj: NewTransactionInputs): Partial<TransactionDataBE>  => {
 

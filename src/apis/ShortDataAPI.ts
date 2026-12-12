@@ -2,7 +2,7 @@ import {APIResponse, APIStatus} from "#root/src/types.ts";
 import {ShortData, ShortDataBE} from "#root/src/routes/portfolio-diary/types.ts";
 import Money from "money-type";
 
-const baseUrl = `${import.meta.env.VITE_API_BASE_URL}/short`;
+const baseUrl = `/api/v1/short`;
 
 const shortMapperFE = (extObj: ShortDataBE): ShortData | null => {
 

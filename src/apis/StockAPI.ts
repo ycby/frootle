@@ -1,7 +1,7 @@
 import {APIResponse, APIStatus, CurrencyKeys, PaginationResponse} from "#root/src/types.ts";
 import {StockData, StockDataBE} from "#root/src/routes/portfolio-diary/types.ts";
 
-const baseUrl = `${import.meta.env.VITE_API_BASE_URL}/stock`;
+const baseUrl = `/api/v1/stock`;
 
 const stockMapperFE = (sourceObj: StockDataBE): StockData => {
 
