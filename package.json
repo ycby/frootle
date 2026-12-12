@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "node": "^26.0.0",
   "imports": {
     "#root/*.js": "./*.js",
     "#root/*.ts": "./*.ts",
