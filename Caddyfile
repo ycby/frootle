@@ -9,7 +9,7 @@
 
 	# handle_path matches /api/v1/* AND strips that prefix before proxying,
 	# so /api/v1/stock -> backend /stock (which is where routes live today).
-	handle_path /api/v1/* {
+	handle /api/* {
 		reverse_proxy https://backend:3000 {
 			transport http {
 				# backend uses a self-signed cert (certs mounted in dev/prod)
@@ -17,6 +17,14 @@
 			}
 		}
 	}
+
+    handle /health {
+        reverse_proxy https://backend:3000 {
+            transport http {
+                tls_insecure_skip_verify
+            }
+        }
+    }
 
 	# named matcher for hashed build assets
 	@immutable path /assets/*

@@ -23,7 +23,6 @@ export default defineConfig({
                 target: 'https://backend:3000',
                 changeOrigin: true,
                 secure: false,
-                rewrite: (path) => path.replace(/^\/api\/v1/, ''),
             }
         }
     }
